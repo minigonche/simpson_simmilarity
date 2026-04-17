@@ -1,0 +1,23 @@
+[package]
+name = "dist_simpson"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "dense"
+path = "src/bin/dense.rs"
+
+[[bin]]
+name = "sparse"
+path = "src/bin/sparse.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+ndarray = { version = "0.16", features = ["blas"] }
+blas-src = { version = "0.10", features = ["openblas"] }
+openblas-src = { version = "0.10", features = ["system"] }
+rayon = "1"
+parquet = "53"
+arrow-array = "53"
+arrow-schema = "53"

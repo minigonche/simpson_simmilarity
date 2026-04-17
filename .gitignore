@@ -1,0 +1,48 @@
+# Agents
+.claude/
+CLAUDE.md
+INSTRUCTIONS.md
+
+# Cluster
+cluster
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+*.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust
+dist_simpson/target/
+**/*.rs.bk
+Cargo.lock
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+
+# Data / output
+data/
+out/
+*.tsv
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
